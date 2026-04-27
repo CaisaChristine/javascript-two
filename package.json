@@ -1,0 +1,19 @@
+{
+  "name": "javascript-two",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "viem": "^2.48.4",
+    "vite": "^8.0.10",
+    "web3": "^4.16.0"
+  }
+}

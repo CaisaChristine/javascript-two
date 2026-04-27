@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="createTransaction.ts" defer></script>
+    <script
+      src="https://kit.fontawesome.com/55174c58a9.js"
+      crossorigin="anonymous">
+    </script>
+    <link rel="stylesheet" href="/assets/site.css">
+    <title>Block</title>
+</head>
+<body>
+     <header>
+        <nav>
+            <div class menu>
+                <ul>
+                    <li class="logo">
+                        <a href="../index.html"><span><i class="fa-brands fa-ethereum"></i></span></a>
+                        <span>Inlämningsuppgift</span>
+                    </li>
+                    <li class="toggle">
+                        <input class="menu-btn" type="checkbox" id="menu-btn" />
+                        <label class="menu-icon" for="menu-btn">
+                            <span class="nav-icon"></span>
+                        </label>
+                    </li>
+
+                    <li class="menu-item"><a href="blocks.html">Block</a></li>
+                    <li class="menu-item"><a href="accounts.html">Konton</a></li>
+                    <li class="menu-item"><a href="createTransaction.html">Transaktioner</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Transaktioner</h1>
+        <h2 id="createTransaction">Skapa en transaktion</h2>
+        <form id="transaction-form">
+      <div class="form-control">
+        <label for="from">Från:</label>
+        <input
+          type="text"
+          name="from"
+          id="from"
+          placeholder="Sändarens plånboksadress" />
+      </div>
+      <div class="form-control">
+        <label for="to">Till:</label>
+        <input
+          type="text"
+          name="to"
+          id="to"
+          placeholder="Mottagarens plånboksadress" />
+      </div>
+      <div class="form-control">
+        <label for="value">Värde:</label>
+        <input
+          type="text"
+          name="value"
+          id="value"
+          placeholder="Value in Ether" />
+      </div>
+      <button class="btn">Skapa</button>
+    </form>
+    </main>
+</body>
+</html>

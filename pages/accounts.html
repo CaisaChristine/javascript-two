@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="accounts.ts" defer></script>
+    <script
+      src="https://kit.fontawesome.com/55174c58a9.js"
+      crossorigin="anonymous">
+    </script>
+    <link rel="stylesheet" href="/assets/site.css">
+    <title>Transaktioner</title>
+</head>
+<body>
+     <header>
+        <nav>
+            <div class menu>
+                <ul>
+                    <li class="logo">
+                        <a href="../index.html"><span><i class="fa-brands fa-ethereum"></i></span></a>
+                        <span>Inlämningsuppgift</span>
+                    </li>
+                    <li class="toggle">
+                        <input class="menu-btn" type="checkbox" id="menu-btn" />
+                        <label class="menu-icon" for="menu-btn">
+                            <span class="nav-icon"></span>
+                        </label>
+                    </li>
+
+                    <li class="menu-item"><a href="blocks.html">Block</a></li>
+                    <li class="menu-item"><a href="accounts.html">Konton</a></li>
+                    <li class="menu-item"><a href="createTransaction.html">Transaktioner</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Konton</h1>
+        <h2 id="balanceHeader">Generera Kontoinformation</h2>
+        <form id="balance-form">
+      <div class="form-control">
+        <label for="address">Plånbok:</label>
+        <input
+          type="text"
+          name="from"
+          id="address"
+          placeholder="Adress" />
+      </div>
+      <button class="btn">Generera</button>
+    </form>
+    <h2>Saldo</h2>
+    <div id="display-balance"></div>
+    </main>
+</body>
+</html>
